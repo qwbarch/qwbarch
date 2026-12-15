@@ -2,13 +2,14 @@
 <!--START_SECTION:wakamonthly-->
 
 ```asm
-Total Time: 9 hrs 40 mins
+Total Time: 4 hrs 51 mins
 
-Kotlin        3 hrs 48 mins         █████████▒░░░░░░░░░░░░░░░   37.98 %
-Python        1 hr 14 mins          ███░░░░░░░░░░░░░░░░░░░░░░   12.36 %
-Haskell       41 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.90 %
-C#            27 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.63 %
-Slint         5 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.98 %
+Kotlin        2 hrs 52 mins         █████████████▓░░░░░░░░░░░   55.29 %
+C#            27 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   08.92 %
+Haskell       9 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.03 %
+Slint         5 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.88 %
+Java          3 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.20 %
+Rust          1 min                 ░░░░░░░░░░░░░░░░░░░░░░░░░   00.60 %
 ```
 
 <!--END_SECTION:wakamonthly-->
