@@ -2,12 +2,12 @@
 <!--START_SECTION:wakamonthly-->
 
 ```asm
-Total Time: 2 hrs 29 mins
+Total Time: 1 hr 48 mins
 
-Kotlin        1 hr 20 mins          ███████████▓░░░░░░░░░░░░░   46.92 %
-C#            27 mins               ████░░░░░░░░░░░░░░░░░░░░░   16.35 %
-Haskell       5 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.01 %
-Java          0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 %
+Kotlin        1 hr 20 mins          ███████████████▒░░░░░░░░░   61.61 %
+C#            28 mins               █████▒░░░░░░░░░░░░░░░░░░░   21.61 %
+Java          0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 %
+Image (svg)   0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 %
 ```
 
 <!--END_SECTION:wakamonthly-->
